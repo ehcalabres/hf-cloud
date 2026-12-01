@@ -2,6 +2,12 @@
 
 A CLI tool for managing HuggingFace model deployments across multiple cloud providers.
 
+> [!WARNING]
+> This repo has been discontinued and split into independent CLI tools for each HF cloud partner. See:
+> - [hf-aws](https://github.com/huggingface/hf-aws)
+> - [hf-azure](https://github.com/huggingface/hf-azure)
+> - hf-gcp (wip)
+
 ## Installation modes
 
 HF-Cloud can be used in two equivalent ways:
